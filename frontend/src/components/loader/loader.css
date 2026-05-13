@@ -1,0 +1,23 @@
+/* frontend/src/components/loader/loader.css */
+.sp-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--sp-muted);
+  font-weight: 800;
+}
+
+.sp-loader__spinner {
+  width: 22px;
+  height: 22px;
+  border: 3px solid rgba(88, 101, 242, 0.18);
+  border-top-color: var(--sp-primary);
+  border-radius: 999px;
+  animation: sp-spin 0.8s linear infinite;
+}
+
+@keyframes sp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

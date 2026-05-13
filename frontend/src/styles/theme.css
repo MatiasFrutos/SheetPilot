@@ -1,0 +1,17 @@
+/* frontend/src/styles/theme.css */
+:root {
+  --sp-bg: #f6f7fb;
+  --sp-surface: rgba(255, 255, 255, 0.86);
+  --sp-surface-strong: #ffffff;
+  --sp-border: rgba(40, 48, 70, 0.12);
+  --sp-text: #172033;
+  --sp-muted: #69758c;
+  --sp-primary: #5865f2;
+  --sp-primary-dark: #4652ce;
+  --sp-danger: #dc2626;
+  --sp-success: #16a34a;
+  --sp-warning: #d97706;
+  --sp-dark: #111827;
+  --sp-shadow: 0 18px 45px rgba(25, 35, 60, 0.10);
+  --sp-radius: 22px;
+}

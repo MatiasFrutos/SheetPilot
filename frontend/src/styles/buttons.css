@@ -1,0 +1,35 @@
+/* frontend/src/styles/buttons.css */
+.sp-btn {
+  border: 0;
+  border-radius: 14px;
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.sp-btn:hover {
+  transform: translateY(-1px);
+}
+
+.sp-btn--primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--sp-primary), var(--sp-primary-dark));
+  box-shadow: 0 12px 28px rgba(88, 101, 242, 0.28);
+}
+
+.sp-btn--ghost {
+  color: var(--sp-text);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--sp-border);
+}
+
+.sp-btn--danger {
+  color: #ffffff;
+  background: var(--sp-danger);
+}
+
+.sp-btn--dark {
+  color: #ffffff;
+  background: var(--sp-dark);
+}

@@ -1,0 +1,39 @@
+/* frontend/src/components/navbar/navbar.css */
+.sp-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--sp-border);
+  background: rgba(246, 247, 251, 0.82);
+  backdrop-filter: blur(22px);
+}
+
+.sp-navbar__title {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sp-navbar__eyebrow {
+  color: var(--sp-muted);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.sp-navbar h1 {
+  font-size: 24px;
+  letter-spacing: -0.04em;
+}
+
+.sp-navbar__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

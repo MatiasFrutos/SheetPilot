@@ -1,0 +1,48 @@
+/* frontend/src/components/upload-box/upload-box.css */
+.sp-upload-box {
+  position: relative;
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 14px;
+  padding: 34px;
+  border: 1px dashed rgba(88, 101, 242, 0.42);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: var(--sp-shadow);
+  transition: 0.2s ease;
+}
+
+.sp-upload-box.is-dragging {
+  border-color: var(--sp-primary);
+  background: rgba(88, 101, 242, 0.08);
+  transform: scale(1.01);
+}
+
+.sp-upload-box__input {
+  display: none;
+}
+
+.sp-upload-box__icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border-radius: 24px;
+  color: #ffffff;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--sp-primary), #111827);
+}
+
+.sp-upload-box h2 {
+  max-width: 640px;
+  font-size: clamp(26px, 4vw, 42px);
+  letter-spacing: -0.05em;
+}
+
+.sp-upload-box p {
+  max-width: 680px;
+  color: var(--sp-muted);
+  line-height: 1.7;
+}

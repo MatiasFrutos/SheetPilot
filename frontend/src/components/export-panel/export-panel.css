@@ -1,0 +1,30 @@
+/* frontend/src/components/export-panel/export-panel.css */
+.sp-export-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 24px;
+  border-radius: 26px;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.18), transparent 22rem),
+    linear-gradient(135deg, #111827, #323b7a);
+  box-shadow: var(--sp-shadow);
+}
+
+.sp-export-panel h2 {
+  font-size: 30px;
+  letter-spacing: -0.04em;
+}
+
+.sp-export-panel p {
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.sp-export-panel__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

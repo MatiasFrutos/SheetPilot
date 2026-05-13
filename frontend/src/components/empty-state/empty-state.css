@@ -1,0 +1,37 @@
+/* frontend/src/components/empty-state/empty-state.css */
+.sp-empty-state {
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 14px;
+  text-align: center;
+  padding: 34px;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-surface);
+  box-shadow: var(--sp-shadow);
+}
+
+.sp-empty-state__icon {
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  border-radius: 24px;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--sp-primary), #111827);
+}
+
+.sp-empty-state h2 {
+  font-size: 32px;
+  letter-spacing: -0.04em;
+}
+
+.sp-empty-state p {
+  max-width: 560px;
+  color: var(--sp-muted);
+  line-height: 1.7;
+}

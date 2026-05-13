@@ -1,0 +1,51 @@
+/* frontend/src/components/column-editor/column-editor.css */
+.sp-column-editor {
+  border: 1px solid var(--sp-border);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.sp-column-editor__head,
+.sp-column-editor__row {
+  display: grid;
+  grid-template-columns: 80px 1fr 120px 260px;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+}
+
+.sp-column-editor__head {
+  color: var(--sp-muted);
+  background: #f8fafc;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sp-column-editor__row {
+  border-top: 1px solid rgba(20, 28, 45, 0.08);
+}
+
+.sp-column-editor__drag {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(17, 24, 39, 0.06);
+  cursor: grab;
+}
+
+.sp-column-editor__actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.sp-column-editor-empty,
+.sp-column-editor__list:empty {
+  padding: 18px;
+  color: var(--sp-muted);
+}

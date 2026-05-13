@@ -1,0 +1,19 @@
+/* frontend/src/pages/columns/columns.css */
+.sp-columns-page {
+  gap: 22px;
+}
+
+@media (max-width: 900px) {
+  .sp-column-editor__head {
+    display: none;
+  }
+
+  .sp-column-editor__row {
+    grid-template-columns: 48px 1fr;
+  }
+
+  .sp-column-editor__actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+}

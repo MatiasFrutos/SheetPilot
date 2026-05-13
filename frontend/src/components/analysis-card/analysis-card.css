@@ -1,0 +1,29 @@
+/* frontend/src/components/analysis-card/analysis-card.css */
+.sp-analysis-card {
+  min-height: 132px;
+  padding: 18px;
+  border: 1px solid var(--sp-border);
+  border-radius: 20px;
+  background: var(--sp-surface);
+  box-shadow: var(--sp-shadow);
+}
+
+.sp-analysis-card span {
+  display: block;
+  color: var(--sp-muted);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.sp-analysis-card strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+
+.sp-analysis-card small {
+  display: block;
+  margin-top: 8px;
+  color: var(--sp-muted);
+}

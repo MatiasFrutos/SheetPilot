@@ -1,0 +1,10 @@
+# backend/.gitignore
+node_modules
+.env
+src/storage/uploads/*
+src/storage/exports/*
+src/storage/temp/*
+
+!src/storage/uploads/.gitkeep
+!src/storage/exports/.gitkeep
+!src/storage/temp/.gitkeep

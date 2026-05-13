@@ -1,0 +1,44 @@
+/* frontend/src/components/data-table/data-table.css */
+.sp-table-wrap {
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid var(--sp-border);
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.sp-data-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+.sp-data-table th,
+.sp-data-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid rgba(20, 28, 45, 0.08);
+  text-align: left;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.sp-data-table th {
+  color: #111827;
+  background: #f8fafc;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.sp-data-table td {
+  color: #334155;
+}
+
+.sp-table-empty {
+  padding: 18px;
+  color: var(--sp-muted);
+  border: 1px solid var(--sp-border);
+  border-radius: 16px;
+  background: #ffffff;
+}
